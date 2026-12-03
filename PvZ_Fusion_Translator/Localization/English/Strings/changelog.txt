@@ -5,78 +5,93 @@ Stay away from other sources like <color=#8B0000>pvzfusion.net</color> or <color
 If you'd like to change the language of the translation, make sure to check out the "Languages" menu in the bottom right of this menu.
 Please visit our community for future updates and support.
 
-<align=center><size=130%>Plants VS. Zombies: Fusion - Update 3.8 Changelog</size></align>
+<align=center><size=130%>Plants VS. Zombies: Fusion - Update 4.0.5 Changelog</size></align>
 
-1. The Gods: Evolved - Revolutionized Plus
-- Added even more evolution paths and upgrade modifiers
-- Added The Gods Expert plants
+1. Memory - Snowy Night Update!
+- Pre-requisite: Defeat Ice-borg Executrix Mk. Alpha in Adventure Extra - Snow Level 9
+- Enter through Recommended Levels
 
-2. Zen Garden Update
-- Added Page Skip function for fast navigation
-- Added Background Change function, you can now adjust the ambience and lighting in the garden
-- Added Endoflame Coins, selling fully grown and max favorability plants gives Endoflame Coins which can be used to buy bulk tools from the new Tool Shop
-- Zen Garden and Grand Garden are now fully separate, you can no longer move plants between them
+2. The Gods Evolved
+- New The Gods Almanac where you can buy paths and upgrades
+- New level progression and currency
 
 3. New Plants
+- Snowy Night Base Plants:
+  - Tundraweed
+  - Sword-shroom
+  - Shield-shroom
+  - Lithops
 - Basic Fusions:
-  - Ice Cactus (Ice-shroom + Cactus)
-  - Trigger-shroom (Cherry Bomb + Fume-shroom)
-  - Torch Driftwood (Torchwood > Sea-shroom)
-  - Roasted Sea-shroom
-  - Melon Tri-pult (Threepeater + Melon-pult)
-  - Kernel Tri-pult (Threepeater + Kernel-pult)
-  - Three-pumpkin (Threepeater > Pumpkin)
-  - Cryo Pumpkin (Ice-shroom > Pumpkin)
-  - Blover Pot (Blover > Flower Pot)
-  - Caltrop-shroom (Fume-shroom + Spikeweed)
-  - Cabbage Tri-pult (Threepeater + Cabbage-pult)
-  - Doom-spreader (Doom-shroom + Threepeater)
-  - Starry Squash (Squash + Starfruit)
-  - Tri-pot (Threepeater > Flower Pot)
+  - Frostbiter (Chomper + Ice-shroom)
+  - Cactus Squash (Squash + Cactus)
+  - Spiky Pumpkin (Spikeweed > Pumpkin)
+  - Fume-spreader (Fume-shroom + Threepeater)
+  - Hot Pot (Jalapeno > Flower Pot)
+  - Sword Tundraweed (Tundraweed + Sword-shroom)
+  - Shield Tundraweed (Tundraweed + Shield-shroom)
+  - Clash-shroom (Sword-shroom + Shield-shroom)
+  - Aqua Tundraweed (Aloe Aqua + Tundraweed)
+  - Aqua Sword-shroom (Aloe Aqua + Sword-shroom)
+  - Aqua Shield-shroom (Aloe Aqua + Shield-shroom)
+  - Lithops Tundraweed (Tundraweed + Lithops)
+  - Sword Lithops (Sword-shroom + Lithops)
+  - Shield Lithops (Shield-shroom + Lithops)
+  - Aqua Lithops (Aloe Aqua + Lithops)
+  - Lichen Firnace (Firnace + Hoarfrost Lichen)
+  - Tundraweed Firnace (Firnace + Tundraweed)
+  - Sword Firnace (Firnace + Sword-shroom)
+  - Shield Firnace (Firnace + Shield-shroom)
+  - Snow Threepeater (Ice-shroom + Threepeater)
+  - Flytrapper (Chomper + Blover)
+  - Ball Cactus (Cactus > Puff-shroom, bugged)
+- Titan Fusion:
+  - Mandiboulder (Spikeweed ∞ [Spikerock] ∞ Spikeweed)
 - Odyssey Fusions:
-  - Common:
-    - Quetzalcoatl Blover (Blover + Cyclover)
-- SP:
-    - SP Phoenix Threepeater (Jalapeno > Phoenix Threepeater)
-    - SP Phoenix Drone (Jalapeno > Phoenix Drone)
-  - Epic:
-    - Deucalion-shroom (Prometheus Liontail + Sea-shroom)
-    - Obsidian Jugger-nut (Spicicle > Jugger-nut)
+  - Common Subspecies:
+    - Pyroboros Pot (Dragonbreath Torcher > Flower Pot)
+  - Legendary:
+    - Final Magnetar
   - Unique:
-    - Peatato Commando (Pea-storm Commando + Potato Mine)
-    - Starcaller Snipea (Snipea + Starfruit)
-- Legendary Fusions:
-  - A.L.E.C.
-- Stellar Fusions:
-  - Stellar Shroomageddon
+    - Drone Commando (Pea-storm Commando + Blover)
+    - Snipurr (Snipea > Cattail)
+    - Snipad (Shovel a Snipot)
+    - Melancholy Commando (Pea-storm Commando + Gloom-shroom)
 
 4. New Zombies
 - Common:
-  - Bowling Zomb-nut
-  - Giga Bowling Zomb-nut
-  - Bedrock Tall-nut Yeti
+  - Lost Automaton
+  - Force Shield Automaton
+  - Vibroblade Automaton
+  - Penguin Automaton
+  - Snowfur Automaton
+  - Snow Crab
+  - Turrethead Automaton
+- Neutral:
+    - Snowbeak
 - Odyssey:
-  - Regular
-    - Giga Football Acrobat Zombie
-    - Giga Football-nut Acrobat Zombie
-    - Element-infused Imp
-  - Mini-bosses:
-    - King Necroflame
-  - Evolved:
-    - Shadow Elephant
-    - Terror Elephant
-    - Crimson Elephant
+    - Harpooneer Frost Tall-nut Zombie
 
-5. Balance Adjustments
-- Shroomageddon Modifier Rework: Blast Absorption > Volatile Barrier, now immune to all damage with a tradeoff
-- Cosmo-pult & Astro-nut Modifiers & Mechanics Rework
-- Infernal Squashwood & Infernal Sparkwood: Can now ignite more kinds of projectiles
-- Element-infused Gargantuar Modifier Rework: Affinity Awakening now summons Element-infused Imps
+5. New Levels
+- Odyssey Gacha: Scratch Off!
+- New I, Zombie default level group levels to replace the crappy old RNG ones
+- ZombiesTD Classic 1 & 2 (enter through Recommended Levels)
 
-6. QOL Optimizations
-- New function to show projectile damage overlay on pressing T (toggleable in the settings)
-- New UI position customization settings
-- New View All Modifiers screen which allows viewing current modifiers in the Modifier Almanac
+6. Noteworthy Balance Changes
+- Odyssey Cursed Mode now has incremental Modifier price increase
+- Reworked Gatling Cherrybomber + Infernal Squashwood synergy
+- New Infernal Sparkwood + SP Phoenix Threepeater/Drone synergy
+- Firnace: buffed Sun production and duration, increased seed packet CD, to reduce micro-management
+- Doom Kelp: No longer leaves a Doom Lily Pad on explosion
+- Charm-shroom & Charmatron: buffed attack speed, nerfed attack damage
+- Both Magnetar Synergy Modifiers [Astral Convergence], [Celestial Beacon] reworked
+- Pulsar: Now Magnetar Modifiers also have effects for Pulsar
+- Coach Zombie: Pole-vaulting distance buff no longer stacks
+- Professor Cherryz: Now more threatening the longer he remains on the field
 
-7. Miscellaneous bug fixes and optimizations.
+7. New Skins
+Tidebreaker Wither-pult
+Moon Festival Selene Cabbage
 
+8. Overhauled Super Level Editor's code editor (untranslated)
+
+9. Miscellaneous bug fixes and optimizations.

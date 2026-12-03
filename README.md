@@ -3,7 +3,7 @@
 
 # Plants vs Zombies: Fusion | Downloads, Resources, etc. 
 ***
-The download links for the Multi-language Mod and the translation files of the Multi-language Mod for PvZ: Fusion, as well as mirrors to the Chinese versions. Current supported base game version: **3.6.1**.
+The download links for the Multi-language Mod and the translation files of the Multi-language Mod for PvZ: Fusion, as well as mirrors to the Chinese versions. Current supported base game version: **3.9**.
 
 > **Discord Server**:
 >
@@ -16,8 +16,19 @@ The download links for the Multi-language Mod and the translation files of the M
  PvZ Fusion Version  |  Platform  |  Download Links 
 ------ | ------ | ------
 **\_Redist (Install these if you have problems launching the game)** | PC | [MEGA](https://mega.nz/file/gzU2QTIY#R71lWGYvXCxG4WBtzLyCRkkHV-WGqKB84rXXR4ikOSg)
-**Multi-Language 3.8 Beta** | PC | [Github Release](https://github.com/Teyliu/PVZF-Translation/releases/tag/3.8_beta)
+**Multi-Language 4.0.5.2 Alpha** | PC | [Github Release](https://github.com/Teyliu/PVZF-Translation/releases/tag/4.0.5_alpha)
+**Multi-Language 3.9 Alpha** | PC | [Github Release](https://github.com/Teyliu/PVZF-Translation/releases/tag/3.9_alpha)
+**Multi-Language 3.8.1 Beta** | PC | [Github Release](https://github.com/Teyliu/PVZF-Translation/releases/tag/3.8.1_beta)
+**English 3.9 by silvershadow** | Android | [Github Release](https://github.com/silvershadowkat/pvzf-android-translation/releases/tag/v3.9-release-9)
 **English 3.6.1 by Joseph Franci** | Android | [Github Release](https://github.com/Teyliu/PVZF-Translation/releases/tag/3.6.1_android)
+**Chinese 4.1** | PC | [MEGA](https://mega.nz/file/4nYiybqC#fvpqcDcgNm6S_vUpW0KysRxHDlceNQ3kQZsCTfw50yk) [Google Drive](https://drive.google.com/file/d/183yvh88iNhOnypwPToOqZkUS0DA-s4Fv/view?usp=sharing)
+**Chinese 4.1** | Android | [MEGA](https://mega.nz/file/J3I2jbwS#5zXAkb4_5uv-0yVsmNSB3Q3PIu7JTQljIG3fa3rrlwU) [Google Drive](https://drive.google.com/file/d/1cq6LfCI17unLtZXy8iWSt_Ka_iITd0KH/view?usp=sharing)
+**Chinese 4.0.5.2** | PC | [MEGA](https://mega.nz/file/43pSVKKQ#vK5Scy7hcxHubT3gf6n0WyUh-u76og3aMwqmKF7suk8) [Google Drive](https://drive.google.com/file/d/1QTC-GXVZSzGPMS1h-5ZPuuglRhJEE0le/view?usp=sharing)
+**Chinese 4.0.5.2** | Android | [MEGA](https://mega.nz/file/FiZyQCLC#XJwpzkSji6hob58PfaPNVYly_kSnPf-LIJqNiIX65Bg) [Google Drive](https://drive.google.com/file/d/1r_i1hDhrXtbyU9qX0btsHVnUV6XCzoLl/view?usp=sharing)
+**Chinese 4.0** | PC | [MEGA1](https://mega.nz/file/icQn1CxC#nOT3QlgcQlcpp3zXZUSmMDQpDAd5xqJqwQFkDXtuCzw) [MEGA2](https://mega.nz/file/QygXhBiI#gKRqZXE9bTjtcONBMqXXR6cTvmKure42305w-axTthA) [Google Drive](https://drive.google.com/file/d/1nZgr6-ler90a93rc2mW6xpPQQoXd1a-Q/view?usp=sharing)
+**Chinese 4.0** | Android | [MEGA1](https://mega.nz/file/HIgV2ARa#53E0TEU3bMd-6Rs52VLncwBBOhvTeeAXshQ6g9OnIYI) [MEGA2](https://mega.nz/file/M6RjQKpQ#le3t2m468uJZtHG03zwCWyexeaPFTw0JCBfDHyAoGLw) [Google Drive](https://drive.google.com/file/d/1S-lY6bNUrEMZ73qVq0BvantRN_1F3Zis/view?usp=sharing)
+**Chinese 3.9** | PC | [MEGA1](https://mega.nz/file/iEJmVCiB#LgM5oqmz9uF6IzGQYkHukjRMoJdDI43L6Pp4kqQu0_g) [MEGA2](https://mega.nz/file/syZlnAJB#6LEdBVYPfDYHINGpnO1acB0HRTUzc1Y_0SxlPQ-oCOE) [Google Drive](https://drive.google.com/file/d/1VMuLhJvi8r58UNzPE-esrWDvZguvAVKd/view?usp=sharing)
+**Chinese 3.9** | Android | [MEGA1](https://mega.nz/file/acJkgQgL#cP_qYAZvTOTAY7wvx9WMiVIsZRr-JxQLbZwnCKec8hU) [MEGA2](https://mega.nz/file/kjRjGIpL#9mwkpciCyYWu9qu-n7ChEfTi1GXwqNrcznfd7dnT3IE) [Google Drive](https://drive.google.com/file/d/1rKFDEr2Kb0AIYWpQZ-AlYeAj4cBtWloy/view?usp=sharing)
 **Chinese 3.8.1** | PC | [MEGA](https://mega.nz/file/mV5ACYba#608FJtZJJZejuRcmJA0UrWMOYOOSfRIFVtuKjjaw7jI) [Google Drive](https://drive.google.com/file/d/1ElKFFm4A9HCR5YoOy2dFbs9XwYFshnYe/view?usp=sharing)
 **Chinese 3.8.1** | Android | [MEGA](https://mega.nz/file/uEhVkILR#flDIuAi4zBP8JhkCWvoMiOQepqyJtrN1l1iIw1cl7iM) [Google Drive](https://drive.google.com/file/d/1qewfz1ssVZGckhHYPP3U-f7ngsD2a8X-/view?usp=sharing)
 **Chinese 3.7** | PC | [MEGA](https://mega.nz/file/6VIy3ZbZ#J0ycntt_DE6XxI6ZwkJsibVGDVED29GyuAF-wqPjWGM) [Google Drive](https://drive.google.com/file/d/1R01-pXXj_179Wa-CeNi7JbvmxsF2bUd2/view?usp=sharing)
@@ -32,12 +43,12 @@ The download links for the Multi-language Mod and the translation files of the M
 
 The Multi-Language version supports the following languages: **English**, **Chinese (Simplified)**, **Indonesian**, **French**, **Spanish**, ***Vietnamese**, **Japanese**, **Ukrainian**, **Romanian** and **Korean**. Other contained languages are empty for the moment.
 
-	Up-to-date 3.8 - None
-	Last Updated 3.7 - English, Indonesian, Vietnamese
+	Up-to-date 3.8.1 - English, Korean
+	Last Updated 3.7 - Indonesian, Vietnamese
 	Last Updated 3.6.1 - Spanish
 	Last Updated 3.4.2 - Ukrainian
 	Gradually updating - French, Japanese
-	Last Updated 3.3.1 - Korean, Romanian
+	Last Updated 3.3.1 - Romanian
 
 	Languages below have been removed due to a lack of updates.
 	Last Updated 2.6.1 - Russian 
